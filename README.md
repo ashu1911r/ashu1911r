@@ -1,4 +1,20 @@
-## Hi there 👋
+# Hi, I'm Abhishek Ranjan 👋
+
+🎓 Student
+
+## Certifications
+- IBM SkillsBuild – Artificial Intelligence Fundamentals
+- Google Cybersecurity Certificate
+
+## Projects
+- Student Management System
+- Library Management System
+
+## Skills
+- Python
+- SQL
+- AI & Machine Learning
+- Cybersecurity
 
 <!--
 **ashu1911r/ashu1911r** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
